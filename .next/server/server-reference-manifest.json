@@ -1,0 +1,76 @@
+{
+  "node": {
+    "121dae752f9b60989aebe5bcf4784e4ccbf9ea0a": {
+      "workers": {
+        "app/login/page": "(rsc)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22D%3A%5C%5CNews%20Website%5C%5Ccms%5C%5Capp%5C%5Cactions.ts%22%2C%5B%22updateArticleAction%22%2C%22saveProfileNameAction%22%2C%22deleteArticleAction%22%2C%22logoutAction%22%2C%22createArticleAction%22%5D%5D%5D&__client_imported__=!",
+        "app/onboarding/page": "(rsc)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22D%3A%5C%5CNews%20Website%5C%5Ccms%5C%5Capp%5C%5Cactions.ts%22%2C%5B%22updateArticleAction%22%2C%22saveProfileNameAction%22%2C%22deleteArticleAction%22%2C%22logoutAction%22%2C%22createArticleAction%22%5D%5D%5D&__client_imported__=!",
+        "app/page": "(rsc)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22D%3A%5C%5CNews%20Website%5C%5Ccms%5C%5Capp%5C%5Cactions.ts%22%2C%5B%22updateArticleAction%22%2C%22saveProfileNameAction%22%2C%22deleteArticleAction%22%2C%22logoutAction%22%2C%22createArticleAction%22%5D%5D%5D&__client_imported__=!",
+        "app/articles/new/page": "(rsc)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22D%3A%5C%5CNews%20Website%5C%5Ccms%5C%5Capp%5C%5Cactions.ts%22%2C%5B%22updateArticleAction%22%2C%22saveProfileNameAction%22%2C%22deleteArticleAction%22%2C%22logoutAction%22%2C%22createArticleAction%22%5D%5D%5D&__client_imported__=!"
+      },
+      "layer": {
+        "app/login/page": "rsc",
+        "app/onboarding/page": "rsc",
+        "app/page": "rsc",
+        "app/articles/new/page": "rsc"
+      }
+    },
+    "380276412b36f364878597e3680df6ee55e3a1db": {
+      "workers": {
+        "app/login/page": "(rsc)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22D%3A%5C%5CNews%20Website%5C%5Ccms%5C%5Capp%5C%5Cactions.ts%22%2C%5B%22updateArticleAction%22%2C%22saveProfileNameAction%22%2C%22deleteArticleAction%22%2C%22logoutAction%22%2C%22createArticleAction%22%5D%5D%5D&__client_imported__=!",
+        "app/onboarding/page": "(rsc)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22D%3A%5C%5CNews%20Website%5C%5Ccms%5C%5Capp%5C%5Cactions.ts%22%2C%5B%22updateArticleAction%22%2C%22saveProfileNameAction%22%2C%22deleteArticleAction%22%2C%22logoutAction%22%2C%22createArticleAction%22%5D%5D%5D&__client_imported__=!",
+        "app/page": "(rsc)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22D%3A%5C%5CNews%20Website%5C%5Ccms%5C%5Capp%5C%5Cactions.ts%22%2C%5B%22updateArticleAction%22%2C%22saveProfileNameAction%22%2C%22deleteArticleAction%22%2C%22logoutAction%22%2C%22createArticleAction%22%5D%5D%5D&__client_imported__=!",
+        "app/articles/new/page": "(rsc)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22D%3A%5C%5CNews%20Website%5C%5Ccms%5C%5Capp%5C%5Cactions.ts%22%2C%5B%22updateArticleAction%22%2C%22saveProfileNameAction%22%2C%22deleteArticleAction%22%2C%22logoutAction%22%2C%22createArticleAction%22%5D%5D%5D&__client_imported__=!"
+      },
+      "layer": {
+        "app/login/page": "rsc",
+        "app/onboarding/page": "rsc",
+        "app/page": "rsc",
+        "app/articles/new/page": "rsc"
+      }
+    },
+    "4a24871eba40e0ec7e8a78d214b13129989a1eed": {
+      "workers": {
+        "app/login/page": "(rsc)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22D%3A%5C%5CNews%20Website%5C%5Ccms%5C%5Capp%5C%5Cactions.ts%22%2C%5B%22updateArticleAction%22%2C%22saveProfileNameAction%22%2C%22deleteArticleAction%22%2C%22logoutAction%22%2C%22createArticleAction%22%5D%5D%5D&__client_imported__=!",
+        "app/onboarding/page": "(rsc)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22D%3A%5C%5CNews%20Website%5C%5Ccms%5C%5Capp%5C%5Cactions.ts%22%2C%5B%22updateArticleAction%22%2C%22saveProfileNameAction%22%2C%22deleteArticleAction%22%2C%22logoutAction%22%2C%22createArticleAction%22%5D%5D%5D&__client_imported__=!",
+        "app/page": "(rsc)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22D%3A%5C%5CNews%20Website%5C%5Ccms%5C%5Capp%5C%5Cactions.ts%22%2C%5B%22updateArticleAction%22%2C%22saveProfileNameAction%22%2C%22deleteArticleAction%22%2C%22logoutAction%22%2C%22createArticleAction%22%5D%5D%5D&__client_imported__=!",
+        "app/articles/new/page": "(rsc)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22D%3A%5C%5CNews%20Website%5C%5Ccms%5C%5Capp%5C%5Cactions.ts%22%2C%5B%22updateArticleAction%22%2C%22saveProfileNameAction%22%2C%22deleteArticleAction%22%2C%22logoutAction%22%2C%22createArticleAction%22%5D%5D%5D&__client_imported__=!"
+      },
+      "layer": {
+        "app/login/page": "rsc",
+        "app/onboarding/page": "rsc",
+        "app/page": "rsc",
+        "app/articles/new/page": "rsc"
+      }
+    },
+    "5b21e3b6dbc2beca659eee0940e26332ef2f5341": {
+      "workers": {
+        "app/login/page": "(rsc)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22D%3A%5C%5CNews%20Website%5C%5Ccms%5C%5Capp%5C%5Cactions.ts%22%2C%5B%22updateArticleAction%22%2C%22saveProfileNameAction%22%2C%22deleteArticleAction%22%2C%22logoutAction%22%2C%22createArticleAction%22%5D%5D%5D&__client_imported__=!",
+        "app/onboarding/page": "(rsc)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22D%3A%5C%5CNews%20Website%5C%5Ccms%5C%5Capp%5C%5Cactions.ts%22%2C%5B%22updateArticleAction%22%2C%22saveProfileNameAction%22%2C%22deleteArticleAction%22%2C%22logoutAction%22%2C%22createArticleAction%22%5D%5D%5D&__client_imported__=!",
+        "app/page": "(rsc)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22D%3A%5C%5CNews%20Website%5C%5Ccms%5C%5Capp%5C%5Cactions.ts%22%2C%5B%22updateArticleAction%22%2C%22saveProfileNameAction%22%2C%22deleteArticleAction%22%2C%22logoutAction%22%2C%22createArticleAction%22%5D%5D%5D&__client_imported__=!",
+        "app/articles/new/page": "(rsc)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22D%3A%5C%5CNews%20Website%5C%5Ccms%5C%5Capp%5C%5Cactions.ts%22%2C%5B%22updateArticleAction%22%2C%22saveProfileNameAction%22%2C%22deleteArticleAction%22%2C%22logoutAction%22%2C%22createArticleAction%22%5D%5D%5D&__client_imported__=!"
+      },
+      "layer": {
+        "app/login/page": "rsc",
+        "app/onboarding/page": "rsc",
+        "app/page": "rsc",
+        "app/articles/new/page": "rsc"
+      }
+    },
+    "5d7283fa890f5872880269347f5f4e5164284f41": {
+      "workers": {
+        "app/login/page": "(rsc)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22D%3A%5C%5CNews%20Website%5C%5Ccms%5C%5Capp%5C%5Cactions.ts%22%2C%5B%22updateArticleAction%22%2C%22saveProfileNameAction%22%2C%22deleteArticleAction%22%2C%22logoutAction%22%2C%22createArticleAction%22%5D%5D%5D&__client_imported__=!",
+        "app/onboarding/page": "(rsc)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22D%3A%5C%5CNews%20Website%5C%5Ccms%5C%5Capp%5C%5Cactions.ts%22%2C%5B%22updateArticleAction%22%2C%22saveProfileNameAction%22%2C%22deleteArticleAction%22%2C%22logoutAction%22%2C%22createArticleAction%22%5D%5D%5D&__client_imported__=!",
+        "app/page": "(rsc)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22D%3A%5C%5CNews%20Website%5C%5Ccms%5C%5Capp%5C%5Cactions.ts%22%2C%5B%22updateArticleAction%22%2C%22saveProfileNameAction%22%2C%22deleteArticleAction%22%2C%22logoutAction%22%2C%22createArticleAction%22%5D%5D%5D&__client_imported__=!",
+        "app/articles/new/page": "(rsc)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22D%3A%5C%5CNews%20Website%5C%5Ccms%5C%5Capp%5C%5Cactions.ts%22%2C%5B%22updateArticleAction%22%2C%22saveProfileNameAction%22%2C%22deleteArticleAction%22%2C%22logoutAction%22%2C%22createArticleAction%22%5D%5D%5D&__client_imported__=!"
+      },
+      "layer": {
+        "app/login/page": "rsc",
+        "app/onboarding/page": "rsc",
+        "app/page": "rsc",
+        "app/articles/new/page": "rsc"
+      }
+    }
+  },
+  "edge": {},
+  "encryptionKey": "RWiY5X77R14kva1OL58pbH1SHaQX7+RuLeLvxvxiyGs="
+}
